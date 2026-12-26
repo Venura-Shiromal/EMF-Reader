@@ -53,7 +53,7 @@ Tested the finished detector around real devices to see the bar graph respond in
 
 ## SPICE Simulation Files
 
-The repository includes separate SPICE files for individual stages alongside the merged full-circuit simulation (update the paths below to match your exact filenames):
+The repository includes separate SPICE files for individual stages alongside the merged full-circuit simulation
 
 | Scope | File | Notes |
 | :--- | :--- | :--- |
@@ -62,8 +62,6 @@ The repository includes separate SPICE files for individual stages alongside the
 | Stage 3 | `Models/LTSpice/Stage 3/Rectifier.asc` | Rectification, `200 kΩ` bleed, and `×2` output scaling |
 | Stage 4 | `Models/LTSpice/Stage 4/LED_Bar.asc` | DC sweep of ladder taps and branch currents |
 | Full Combined Circuit | `Models/LTSpice/Full Circuit/EMF.asc` | Single-file merged simulation of all four stages |
-
-> **Simulation note:** For LED checks in LTspice, low-$V_f$ references (such as `QTLP690C` or custom low-drop `.model` cards) approximate the ladder thresholds much closer than high-$V_f$ InGaN models.
 
 ## Behavior & Trade-Offs
 
